@@ -1,0 +1,16 @@
+services:
+  backend:
+    image: fayz0924/library-api:1.0
+    environment:
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}   # each user's own key
+    ports:
+      - "8000:8000"
+
+  frontend:
+    image: fayz0924/library-page:1.0
+    environment:
+      - API_URL=http://backend:8000/ask
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend

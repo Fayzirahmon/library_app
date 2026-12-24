@@ -1,0 +1,15 @@
+services:
+  backend:                      # the FastAPI agent API
+    build: ./backend            # folder that holds its Dockerfile
+    env_file: ./backend/.env    # GOOGLE_API_KEY, read at run time
+    ports:
+      - "8000:8000"             # computer port : container port
+
+  frontend:                     # the Streamlit page
+    build: ./frontend
+    environment:
+      - API_URL=http://backend:8000/ask   # "backend" is the service name
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend                 # start the backend first

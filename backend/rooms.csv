@@ -1,0 +1,12 @@
+room,capacity,day,free_time
+L3-01,4,Monday,10:00-12:00
+L3-03,8,Monday,14:00-16:00
+L3-02,6,Tuesday,09:00-11:00
+L3-04,8,Tuesday,15:00-17:00
+L3-01,4,Wednesday,13:00-15:00
+L3-02,6,Wednesday,10:00-12:00
+L3-03,8,Wednesday,16:00-18:00
+L3-04,8,Thursday,09:00-11:00
+L3-01,4,Friday,14:00-16:00
+L3-02,6,Saturday,10:00-12:00
+L3-01,4,Sunday,10:00-12:00
