@@ -172,7 +172,7 @@ library_app/
 
 ## Design decisions
 
-- **The API key is never baked into an image.** `.dockerignore` excludes `.env`, and the key is injected at run time (`env_file` / `${GOOGLE_API_KEY}`). That makes the public Docker Hub images safe to share.
+- **The API key is never leaked into an image.** `.dockerignore` excludes `.env`, and the key is injected at run time (`env_file` / `${GOOGLE_API_KEY}`). That makes the public Docker Hub images safe to share.
 - **Model fallback.** `FallbackChatGenerator` tries three Gemini models in order, so the app keeps working when one model is busy or out of free quota.
 - **Grounded answers.** The agent may only answer from tool output, which prevents hallucinated room numbers or fees.
 - **Service discovery.** Inside Compose, the frontend reaches the backend at `http://backend:8000` (the service name), because `127.0.0.1` inside a container is the container itself. `API_URL` is configurable, so the same frontend code works with and without Docker.
