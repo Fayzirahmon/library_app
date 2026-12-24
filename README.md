@@ -184,4 +184,4 @@ Python 3.12 · Haystack 3 (Agent, tools) · Google Gemini · FastAPI + Uvicorn �
 
 ---
 
-Built for SWE402 Data Mining at Xiamen University Malaysia (Tutorials 12 and 13).
+
